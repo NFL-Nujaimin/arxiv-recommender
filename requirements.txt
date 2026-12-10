@@ -1,0 +1,6 @@
+torch
+sentence-transformers
+kaggle
+six
+pandas
+pyarrow
