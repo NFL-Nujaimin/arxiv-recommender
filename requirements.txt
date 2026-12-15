@@ -4,3 +4,7 @@ kaggle
 six
 pandas
 pyarrow
+faiss-cpu
+umap-learn 
+hdbscan 
+scikit-learn
