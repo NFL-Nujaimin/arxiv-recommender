@@ -1,0 +1,153 @@
+topic,label,papers,share_2025_%,growth_pp_per_year
+47,"graphs, graph, vertices",50036,1.34,-0.075
+19,"string, gauge, theory",49788,0.54,-0.066
+27,"pi, decays, bar",48690,0.59,-0.063
+60,"channel, wireless, communication",48127,1.61,-0.039
+78,"robot, policy, reinforcement",47948,2.73,0.239
+80,"random, stochastic, brownian",46893,0.94,-0.092
+129,"varieties, moduli, projective",45573,0.9,-0.056
+113,"magnetic, spin, magnetization",44640,0.96,-0.058
+18,"inflation, universe, cosmological",43599,0.73,-0.056
+102,"reasoning, llms, language",43594,3.96,0.824
+122,"curvature, manifolds, ricci",42902,0.84,-0.062
+95,"pose, scene, point",41883,2.48,0.226
+97,"visual, multimodal, image",39917,3.41,0.67
+30,"higgs, boson, higgs boson",39757,0.42,-0.08
+84,"quantum, entanglement, states",38481,0.71,-0.052
+128,"algebras, algebra, lie",38295,0.7,-0.045
+75,"quantum, circuit, circuits",38218,1.89,0.137
+23,"black, black hole, hole",37414,0.85,-0.026
+106,"superconducting, superconductivity, superconductors",36639,0.52,-0.065
+91,"optical, laser, photon",36099,1.02,-0.037
+101,"language, translation, languages",35762,1.49,-0.06
+100,"software, code, agents",35442,2.28,0.366
+37,"segmentation, medical, images",34412,2.01,0.122
+26,"qcd, gauge, lattice",34143,0.38,-0.047
+74,"regression, estimator, estimation",33679,0.97,-0.057
+137,"x-ray, emission, pulsar",32764,0.5,-0.035
+149,"galaxies, galaxy, halo",31500,0.61,-0.02
+59,"logic, semantics, automata",31328,0.79,-0.059
+2,"solar, magnetic, plasma",30824,0.65,-0.064
+39,"speech, audio, speaker",29690,1.67,0.063
+33,"integrable, equations, hamiltonian",29622,0.4,-0.05
+115,"element, finite element, numerical",29613,0.9,-0.074
+127,"spaces, operators, hardy",29575,0.62,-0.063
+28,"neutrino, neutrinos, dark matter",29535,0.43,-0.053
+85,"quantum, quantum systems, bath",28455,0.64,-0.025
+86,"optical, plasmonic, light",28400,0.68,-0.062
+20,"gravity, quantum gravity, relativity",28076,0.37,-0.057
+126,"omega, solutions, elliptic",27726,0.69,-0.054
+58,"memory, hardware, computing",27314,1.1,0.021
+116,"groups, group, subgroups",27280,0.57,-0.048
+21,"nuclei, nuclear, neutron",27030,0.41,-0.035
+76,"bose-einstein, superfluid, condensate",26152,0.34,-0.043
+32,"parton, parton distributions, gluon",25874,0.27,-0.035
+140,"stars, stellar, fe",25366,0.46,-0.026
+103,"entropy, langevin, particle",25191,0.44,-0.042
+112,"spin, heisenberg, phase",25023,0.4,-0.046
+31,"collisions, au, gev",24172,0.29,-0.037
+53,"matrix, sparse, recovery",23665,0.56,-0.061
+63,"games, game, players",23209,0.74,-0.027
+108,"topological, weyl, insulators",23121,0.64,-0.065
+105,"exciton, monolayer, excitons",22960,0.67,-0.051
+66,"uncertainty, classification, latent",22841,0.92,-0.046
+45,"functional, density functional, density",22580,0.5,-0.03
+17,"noncommutative, dirac, lorentz",22455,0.26,-0.034
+34,"networks, network, community",22436,0.44,-0.066
+90,"atoms, rydberg, atom",22248,0.45,-0.03
+133,"curves, elliptic, elliptic curves",22222,0.51,-0.031
+110,"equations, solutions, navier-stokes",22050,0.54,-0.041
+71,"social, media, news",22024,1.17,0.061
+64,"ai, governance, intelligence",21668,1.67,0.263
+121,"knot, knots, homology",21660,0.4,-0.029
+125,"equation, schr, odinger",21596,0.4,-0.049
+61,"ising, critical, spin",21322,0.31,-0.023
+99,"object, segmentation, object detection",21051,0.82,-0.106
+6,"telescope, astronomical, telescopes",20684,0.46,-0.04
+92,"graphene, bilayer, bilayer graphene",20487,0.32,-0.063
+55,"quantization, memory, gpu",20324,1.2,0.082
+52,"convex, convergence, optimization",20067,0.68,-0.038
+132,"ideals, ring, modules",19987,0.45,-0.024
+151,"galaxies, redshift, galaxy",19836,0.35,-0.005
+111,"ergodic, measures, measure",19770,0.45,-0.024
+72,"causal, treatment, treatment effect",19770,0.92,0.018
+24,"detector, detectors, readout",19459,0.5,-0.038
+25,"neural, physics-informed, neural networks",19192,1.27,0.101
+11,"control, controller, systems",19141,0.75,-0.031
+48,"polytopes, polytope, tilings",19141,0.4,-0.044
+93,"attention, language, transformers",18599,1.47,0.314
+73,"market, volatility, price",18571,0.55,-0.013
+118,"granular, droplet, flow",18487,0.43,-0.043
+94,"image, super-resolution, images",18440,0.91,0.021
+135,"prime, primes, integers",18401,0.45,-0.03
+104,"si, surface, silicon",18367,0.42,-0.024
+8,"graph, node, gnns",18361,0.93,-0.012
+44,"adversarial, attacks, attack",18123,0.99,0.006
+68,"regret, bandit, bandits",17838,0.71,-0.037
+114,"turbulence, turbulent, flow",17501,0.45,-0.028
+134,"zeta, series, hypergeometric",17486,0.33,-0.042
+10,"gravitational, gravitational wave, gravitational-wave",17431,0.57,-0.008
+88,"domain, label, learning",17179,0.66,-0.121
+65,"neural, neural networks, networks",16926,0.67,-0.062
+51,"privacy, federated, federated learning",16652,0.97,0.038
+43,"optimization, multi-objective, algorithm",16315,0.6,-0.028
+62,"carlo, monte, monte carlo",16186,0.57,-0.001
+77,"traffic, driving, autonomous",16124,0.86,0.041
+40,"power, energy, grid",15683,0.68,-0.017
+130,"permutations, words, permutation",15590,0.33,-0.021
+22,"holographic, entropy, black",15442,0.29,-0.03
+82,"video, action, action recognition",15418,0.73,-0.014
+69,"dots, quantum dots, dot",15328,0.21,-0.017
+146,"molecular, cores, clouds",15255,0.26,-0.024
+49,"visualization, vr, reality",15235,0.88,0.086
+150,"galaxies, gas, molecular gas",15231,0.26,-0.015
+89,"josephson, majorana, topological",15198,0.28,-0.021
+83,"blockchain, security, consensus",15140,0.53,-0.038
+15,"recommendation, recommender, user",15049,0.71,0.021
+123,"glass, glasses, liquid",14751,0.23,-0.028
+136,"agn, quasars, radio",14717,0.29,-0.015
+38,"anomaly, anomaly detection, time series",14657,0.91,0.062
+5,"brain, spiking, neurons",14532,0.59,0.02
+3,"codes, code, linear codes",13906,0.31,-0.018
+138,"clusters, cluster, globular",13803,0.21,-0.018
+7,"eeg, ecg, signals",13772,0.81,0.059
+35,"synchronization, oscillators, chaotic",13762,0.25,-0.023
+120,"spaces, banach, space",13182,0.27,-0.03
+81,"algebras, algebra, von neumann",13153,0.23,-0.017
+131,"category, categories, monoidal",13065,0.32,-0.013
+144,"planets, planet, transit",13050,0.37,-0.02
+14,"beam, laser, electron",12997,0.28,-0.031
+42,"malware, android, privacy",12876,0.66,0.038
+87,"clinical, medical, llms",12856,0.93,0.158
+98,"sar, images, imagery",12852,0.74,0.034
+124,"polymer, polymers, chain",12848,0.21,-0.019
+4,"neutron, neutron stars, stars",12276,0.24,-0.023
+41,"weather, forecasting, climate",12268,0.75,0.077
+119,"crack, fracture, elastic",11914,0.31,-0.034
+36,"species, population, phylogenetic",11756,0.26,-0.009
+117,"cell, membrane, cells",11735,0.29,-0.023
+13,"sn, ia, sne",11485,0.23,-0.009
+148,"planets, planet, planetary",11338,0.23,-0.025
+16,"neutrino, icecube, neutrinos",11314,0.25,-0.023
+56,"protein, molecular, drug",11163,0.68,0.095
+67,"quantum, key distribution, key",10695,0.37,0.011
+96,"face, recognition, face recognition",10615,0.37,-0.056
+57,"materials, machine learning, machine",10540,0.67,0.055
+54,"cardinals, kappa, cardinal",10408,0.22,-0.025
+29,"epidemic, covid-, infection",10281,0.25,-0.11
+70,"citation, scientific, research",10258,0.34,-0.019
+143,"cmb, microwave background, microwave",10246,0.19,-0.009
+50,"cell, gene, reaction",10049,0.25,-0.001
+139,"dwarf, dwarfs, white",9996,0.18,-0.009
+109,"hall, quantum hall, fractional quantum",9913,0.14,-0.012
+142,"lensing, lens, weak lensing",9908,0.21,-0.008
+12,"grb, grbs, bursts",9816,0.16,-0.01
+145,"dust, disk, disks",9600,0.18,-0.016
+107,"dislocation, alloys, grain",9588,0.23,-0.027
+9,"distributed, consensus, agents",8931,0.26,-0.033
+79,"continual, continual learning, forgetting",8862,0.48,0.034
+141,"clusters, cluster, x-ray",8169,0.11,-0.008
+1,"earthquake, climate, earthquakes",7154,0.2,-0.003
+46,"diamond, nv, centers",6888,0.22,-0.006
+147,"asteroid, asteroids, comet",5691,0.12,-0.02
+0,"casimir, force, casimir force",4657,0.05,-0.006

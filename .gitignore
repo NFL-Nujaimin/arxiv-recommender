@@ -169,9 +169,6 @@ conda-meta/
 # Rope project settings
 .ropeproject
 
-# mkdocs/Zensical documentation
-/site
-
 # mypy
 .mypy_cache/
 .dmypy.json
@@ -223,4 +220,4 @@ __marimo__/
 .streamlit/secrets.toml
 
 #dataset
-data/
+/data/
