@@ -4,10 +4,14 @@ const DATA = "data";
 const LS_SAVED = "axr.saved";
 const LS_HIDDEN = "axr.hidden";
 const N_RECS = 30;
+const N_POPULAR = 10;
 const EXAMPLES = {
-  "Federated learning + explainability": ["1602.05629", "1705.07874", "1912.04977"],
   "Large language models": ["1706.03762", "2005.14165", "2203.02155"],
   "Computer vision": ["1512.03385", "2010.11929", "2103.00020"],
+  "Generative models": ["2006.11239", "2112.10752", "1312.6114"],
+  "Reinforcement learning": ["1707.06347", "1801.01290", "1509.02971"],
+  "Quantum computing": ["1801.00862", "quant-ph/9707021"],
+  "Cosmology": ["1807.06209", "astro-ph/9805201"],
 };
 
 const state = {
@@ -84,7 +88,7 @@ function relatedTo(from) {
 function renderSaved() {
   const box = $("#saved");
   if (!state.saved.length) { box.innerHTML = ""; return; }
-  box.innerHTML = `<h3>Saved (${state.saved.length})</h3><ul class="saved-list">` +
+  box.innerHTML = `<h3>Saved (${state.saved.length}) <button data-act="clear" class="quiet">Clear all</button></h3><ul class="saved-list">` +
     state.saved.map((id) => {
       const p = state.byId.get(id);
       return `<li data-id="${esc(id)}"><span>${esc(p ? short(p.t, 90) : id)}${p ? ` <span class="muted">(${p.y})</span>` : ""}</span>
@@ -112,8 +116,17 @@ function renderSearch() {
 async function renderRecs() {
   const box = $("#recs");
   if (!state.saved.length) {
-    box.innerHTML = `<div class="empty"><p>Save a few papers above to get recommendations, or try an example:</p>` +
+    const examples = `<div class="empty"><p>Save a few papers above to get recommendations, or start from a field:</p>` +
       Object.keys(EXAMPLES).map((k) => `<button data-example="${esc(k)}">${esc(k)}</button>`).join(" ") + `</div>`;
+    box.innerHTML = examples;
+    try {
+      const feed = await getJSON("feeds/all.json");
+      const hidden = new Set(state.hidden);
+      const items = feed.trending.filter((p) => !hidden.has(p.id)).slice(0, N_POPULAR);
+      if (!state.saved.length) {
+        box.innerHTML = examples + `<h2>Popular across arXiv right now</h2>` + items.map((p) => card(p, p.why)).join("");
+      }
+    } catch {}
     return;
   }
   box.innerHTML = `<p class="muted">Loading…</p>`;
@@ -189,6 +202,11 @@ document.addEventListener("click", (ev) => {
   }
   const btn = ev.target.closest("[data-act]");
   if (!btn) return;
+  if (btn.dataset.act === "clear") {
+    state.saved = [];
+    refresh();
+    return;
+  }
   const id = btn.closest("[data-id]")?.dataset.id;
   if (!id) return;
   const act = btn.dataset.act;

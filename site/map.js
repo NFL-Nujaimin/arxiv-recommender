@@ -152,12 +152,20 @@ function draw() {
   ctx.lineWidth = 3;
   ctx.strokeStyle = css.getPropertyValue("--panel").trim() || "#fff";
   ctx.fillStyle = css.getPropertyValue("--text").trim() || "#000";
+  const W = ctx.canvas.clientWidth;
+  const placed = [];
   for (const t of labelTopics) {
     const c = centre.get(t);
     if (!c) continue;
     const text = shortLabel(map.topicById.get(t));
-    ctx.strokeText(text, c[0] / c[2], c[1] / c[2]);
-    ctx.fillText(text, c[0] / c[2], c[1] / c[2]);
+    const tw = ctx.measureText(text).width;
+    const x = Math.min(Math.max(c[0] / c[2], tw / 2 + 4), W - tw / 2 - 4);
+    const y = c[1] / c[2];
+    const box = [x - tw / 2 - 3, y - 10, x + tw / 2 + 3, y + 5];
+    if (placed.some((b) => b[0] < box[2] && box[0] < b[2] && b[1] < box[3] && box[1] < b[3])) continue;
+    placed.push(box);
+    ctx.strokeText(text, x, y);
+    ctx.fillText(text, x, y);
   }
 }
 

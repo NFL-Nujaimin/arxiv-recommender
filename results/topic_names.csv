@@ -1,0 +1,153 @@
+topic,name
+0,Casimir effect
+1,Geophysics and climate data
+2,Solar and plasma astrophysics
+3,Error-correcting codes
+4,Neutron stars
+5,Spiking and neuromorphic networks
+6,Telescopes and instruments
+7,Biosignals (EEG and ECG)
+8,Graph neural networks
+9,Distributed optimisation
+10,Gravitational waves
+11,Control theory
+12,Gamma-ray bursts
+13,Supernovae
+14,Particle accelerators
+15,Recommender systems
+16,Cosmic rays and neutrino detection
+17,Noncommutative and Lorentz-violating fields
+18,Inflation and dark energy
+19,String theory and supersymmetry
+20,Quantum gravity
+21,Nuclear structure
+22,Holography and AdS/CFT
+23,Black holes
+24,Particle detectors
+25,Diffusion models and neural PDEs
+26,Lattice QCD
+27,Hadron decays
+28,Dark matter and neutrino physics
+29,Epidemic modelling
+30,Higgs and LHC physics
+31,Heavy-ion collisions
+32,Parton distributions
+33,Integrable systems
+34,Complex networks
+35,Synchronisation and chaos
+36,Evolution and collective behaviour
+37,Medical image segmentation
+38,Time-series forecasting
+39,Speech and audio
+40,Power grids and energy
+41,Weather forecasting
+42,Security and privacy
+43,Combinatorial optimisation
+44,Adversarial robustness
+45,Density functional theory
+46,NV centres and quantum sensing
+47,Graph theory
+48,Polytopes and tilings
+49,Human-computer interaction
+50,Systems biology
+51,Federated learning and privacy
+52,Convex optimisation
+53,Sparse recovery and compressed sensing
+54,Set theory and logic
+55,Efficient deep learning
+56,Drug discovery and molecules
+57,Machine learning for materials
+58,Computer systems and hardware
+59,Programming languages and logic
+60,Wireless communication
+61,Ising models and spin glasses
+62,Monte Carlo and sampling
+63,Game theory and fairness
+64,AI governance and safety
+65,Deep learning optimisation
+66,Probabilistic and interpretable ML
+67,Quantum cryptography
+68,Bandits and reinforcement learning theory
+69,Quantum dots
+70,Science of science
+71,Social media analysis
+72,Causal inference
+73,Financial markets
+74,Statistical inference
+75,Quantum computing
+76,Bose-Einstein condensates
+77,Autonomous driving
+78,Robot learning
+79,Continual learning
+80,Random processes
+81,Operator algebras
+82,Video understanding
+83,Blockchain and IoT
+84,Quantum entanglement
+85,Open quantum systems
+86,Photonics and metamaterials
+87,Clinical NLP and LLMs
+88,Domain adaptation and meta-learning
+89,Majorana and superconducting junctions
+90,Cold atoms and Rydberg physics
+91,Quantum optics
+92,Graphene
+93,Transformers and LLM training
+94,Image generation and restoration
+95,3D vision
+96,Face recognition
+97,Vision-language models
+98,Remote sensing
+99,Object detection and segmentation
+100,LLM agents and code
+101,Machine translation and NLP
+102,LLM reasoning and alignment
+103,Stochastic thermodynamics
+104,Surfaces and molecular electronics
+105,2D materials and phonons
+106,Superconductivity
+107,Alloys and dislocations
+108,Topological insulators
+109,Quantum Hall effect
+110,Fluid equations (Navier-Stokes)
+111,Ergodic theory
+112,Quantum magnetism
+113,Magnetism and spintronics
+114,Turbulence
+115,Numerical methods (finite elements)
+116,Group theory
+117,Biophysics and active matter
+118,Granular matter and droplets
+119,Fracture and elasticity
+120,Banach spaces
+121,Knot theory and symplectic topology
+122,Riemannian geometry
+123,Glasses and liquids
+124,Polymers and colloids
+125,Nonlinear Schrödinger equations
+126,Elliptic PDEs
+127,Harmonic analysis
+128,Lie algebras and Hopf algebras
+129,Algebraic geometry
+130,Permutations and combinatorics
+131,Category theory
+132,Commutative algebra
+133,Elliptic curves and modular forms
+134,Zeta functions and special series
+135,Prime numbers
+136,Active galactic nuclei
+137,X-ray sources and pulsars
+138,Star clusters
+139,White and brown dwarfs
+140,Stellar abundances
+141,Galaxy clusters
+142,Gravitational lensing
+143,Cosmic microwave background
+144,Exoplanets
+145,Dust and protoplanetary disks
+146,Molecular clouds
+147,Asteroids and comets
+148,Planet formation and orbits
+149,Galaxy formation and dark matter haloes
+150,Star formation in galaxies
+151,High-redshift galaxies
