@@ -32,7 +32,7 @@ flowchart LR
 3. **Re-ranking.** A popularity penalty (β = 0.25) stops the list from being only famous papers, and MMR (λ = 0.6) spreads it across topics.
 4. **Explanations.** The top SHAP contributions of each item become plain reasons, such as "cited by 2 of your saved papers" or "37 citations in the last year".
 
-Topics come from unsupervised clustering: UMAP (5-D) + HDBSCAN on a 300k sample finds 152 topics, labelled with c-TF-IDF keywords. Every paper is assigned to its nearest topic, which powers the topic feeds and the map.
+Topics come from unsupervised clustering: UMAP (5-D) + HDBSCAN on a 300k sample finds 152 topics. c-TF-IDF keywords describe each one, and I named them by hand from the keywords and their most-cited papers. Every paper is assigned to its nearest topic, which powers the topic feeds and the map.
 
 ## Results
 
@@ -152,12 +152,12 @@ Run all scripts from the repo root, in this order. Outputs go to `data/` (git-ig
 | Stage | Scripts |
 |---|---|
 | Data and embeddings | `prepare_metadata` → `embed_papers` → `build_index` → `eval_index` |
-| Topics | `fit_topics` → `assign_topics` |
+| Topics | `fit_topics` → `assign_topics` → `apply_topic_names` |
 | Simulated users | `build_users` → `fetch_labels` → `eval_retrieval` → `diagnose_misses` |
 | Citation graph | `probe_openalex_arxiv` → `fetch_graph` (needs `OPENALEX_API_KEY`) → `build_graph` → `eval_graph_retrieval` |
 | Ranker | `build_rank_data` → `train_ranker` → `ablate_and_explain` → `eval_cold_start_mmr` |
 | Serving | `export_serving` → `eval_serving_fixes` → `try_engine` → `quick_load` → `benchmark_scale` |
-| Demo and data | `precompute_static` → `upload_data` |
+| Demo and data | `precompute_static` → `apply_topic_names` → `upload_data` |
 
 Embedding runs on Apple MPS (or CUDA). The OpenAlex crawl cost about $1.62 over three daily runs.
 
@@ -173,7 +173,7 @@ site/       static demo (HTML/JS) and its precomputed data
 ## Limitations
 
 - **Simulated users.** Citations are a proxy for interest. Real clicks and saves would be noisier and might reward different features.
-- **Topic labels** are raw c-TF-IDF keywords, not curated names.
+- **Topic names** were written by hand for this clustering. Refitting the topics means naming them again.
 - **Graph freshness.** New papers enter semantic search right away, but their citation links need another OpenAlex crawl.
 - **English-only encoder**, with titles and abstracts only (no full text).
 
