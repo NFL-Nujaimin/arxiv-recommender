@@ -1,0 +1,9 @@
+profile,rule,cand_recall,R@100,nDCG@10
+1,mean vector (current),0.241,0.113,0.202
+1,one per paper,0.241,0.113,0.202
+2,mean vector (current),0.287,0.138,0.218
+2,one per paper,0.271,0.132,0.209
+3,mean vector (current),0.308,0.148,0.234
+3,one per paper,0.293,0.144,0.223
+5,mean vector (current),0.329,0.165,0.253
+5,one per paper,0.312,0.161,0.241

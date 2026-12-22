@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>arXiv Recommender</title>
+  <meta name="description" content="Paper recommendations over 3.28M arXiv papers: citation graph + semantic retrieval + LightGBM ranking.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="brand">
+      <h1>arXiv Recommender</h1>
+      <span id="snapshot" class="muted"></span>
+    </div>
+    <nav>
+      <button data-tab="foryou" class="active">For you</button>
+      <button data-tab="trending">Trending</button>
+      <button data-tab="map">Topic map</button>
+      <button data-tab="about">About</button>
+    </nav>
+  </header>
+
+  <main>
+    <section id="tab-foryou">
+      <div class="panel">
+        <h2>Your papers</h2>
+        <p class="muted">Save 3 to 5 papers you like. Recommendations update instantly and are kept in this browser only.</p>
+        <input id="search" type="search" autocomplete="off"
+               placeholder="Search the demo catalog by title, author or arXiv id">
+        <div id="search-results"></div>
+        <div id="saved"></div>
+        <div class="controls">
+          <label>Focused <input id="explore" type="range" min="0" max="1" step="0.1" value="0.5"> Explore</label>
+          <button id="reset-hidden" class="quiet">Reset hidden papers</button>
+        </div>
+      </div>
+      <div id="recs"></div>
+    </section>
+
+    <section id="tab-trending" hidden>
+      <div class="panel">
+        <label>Topic <select id="topic"></select></label>
+      </div>
+      <div id="feed"></div>
+    </section>
+
+    <section id="tab-map" hidden>
+      <div class="panel">
+        <p class="muted">50,000 sampled papers placed by a 2-D UMAP of their embeddings and coloured by topic
+          (152 topics found with HDBSCAN). Hover over a dot for its title, click to open it on arXiv.</p>
+        <label>Highlight topic <select id="map-topic"></select></label>
+        <p id="map-topic-info" class="muted"></p>
+      </div>
+      <div id="map-wrap">
+        <canvas id="map-canvas"></canvas>
+        <div id="map-tip" hidden></div>
+        <p id="map-status" class="muted"></p>
+      </div>
+      <div id="map-legend" class="legend"></div>
+    </section>
+
+    <section id="tab-about" hidden>
+      <div class="panel prose">
+        <h2>How it works</h2>
+        <p>A two-stage recommender over all 3.28M arXiv papers:</p>
+        <ol>
+          <li><b>Retrieval</b>: semantic search (MiniLM embeddings, FAISS IVF-PQ) plus a citation-graph source
+            (“what do papers like yours cite?”, 64M citation links from OpenAlex).</li>
+          <li><b>Ranking</b>: a LightGBM LambdaMART model with 18 features, a popularity penalty and diversity re-ranking,
+            with SHAP-based “why” reasons.</li>
+        </ol>
+        <p>Offline, on 4,008 held-out researchers: nDCG@10 of 0.251, 7× semantic search alone; three saved papers already give 93% of full quality.</p>
+        <p>This page is a <b>static demo</b>: the full engine precomputed related papers for ~30k well-known papers,
+          and your browser combines them (item-to-item collaborative filtering). The full engine, with free-text queries
+          over all 3.28M papers in about 20 ms, runs locally from the repository.</p>
+        <p><a href="https://github.com/NFL-Nujaimin/arxiv-recommender" target="_blank" rel="noopener">Code, evaluation and write-up on GitHub</a></p>
+      </div>
+    </section>
+  </main>
+
+  <dialog id="related-dialog">
+    <div class="dialog-head">
+      <h2 id="related-title"></h2>
+      <button id="related-close" class="quiet" aria-label="Close">×</button>
+    </div>
+    <div id="related-list"></div>
+  </dialog>
+
+  <script src="app.js"></script>
+  <script src="map.js"></script>
+</body>
+</html>

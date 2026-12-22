@@ -1,0 +1,6 @@
+ordering,R@10,R@100,R@500,nDCG@10,trees,nDCG@10 change
+all features,0.051,0.173,0.285,0.251,147,0.0
+- own-reference count,0.045,0.167,0.283,0.231,248,-0.02
+- all graph features,0.026,0.117,0.25,0.171,210,-0.08
+- popularity and age,0.044,0.152,0.264,0.206,147,-0.045
+- similarity,0.05,0.171,0.281,0.248,201,-0.003

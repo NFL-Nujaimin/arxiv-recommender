@@ -1,0 +1,6 @@
+source,R@100,R@500,R@1000,nDCG@10
+popular (global),0.024,0.056,0.076,0.057
+"semantic, multi-interest",0.04,0.092,0.128,0.035
+graph: your refs,0.14,0.2,0.21,0.204
+graph: you + 200 neighbours,0.124,0.248,0.306,0.175
+hybrid 500+500,0.102,0.217,0.283,0.108

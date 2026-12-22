@@ -1,0 +1,4 @@
+ordering,R@10,R@100,R@500,nDCG@10
+semantic order,0.008,0.04,0.092,0.035
+graph order,0.033,0.124,0.248,0.175
+LightGBM ranker,0.051,0.173,0.285,0.251
